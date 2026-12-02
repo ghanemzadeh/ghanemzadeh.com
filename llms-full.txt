@@ -6,14 +6,14 @@ Nasser Ghanemzadeh has spent 17+ years building products and companies across AI
 
 His live R&D lab is Vectig, investor updates and runway forecasting for early-stage founders, built solo with Claude Code, in public. Most workflow patterns he ships into a client codebase have already run in Vectig first.
 
-He is the author of three books: Daily Wisdom (366 one-page meditations on mental models, misjudgment, and money for founders, investors, and managers; out October 6, 2026 on Kindle, in paperback, and in hardcover), Forward Deployed AI Engineering (a working guide to the Forward Deployed AI Engineer role: what it is, where it came from, how it is practiced, and how to do it well; 304 pages, first edition May 2026, Version 1.5 August 2026) and Founder Mode (how great founders stay close to product, people, judgment, and execution as companies scale). He writes a weekly newsletter, Nasser Ghanemzadeh’s Newsletter, which runs one real decision through one mental model for founders who invest and investors who build, and his work has been covered in Forbes, TechCrunch, Al Jazeera, and HuffPost. He is also the founder of Techly Media (https://techly.me/), his media and publishing brand.
+He is the author of three books: Daily Wisdom (366 one-page meditations on mental models, misjudgment, and money for founders, investors, and managers; out October 6, 2026 on Kindle, in paperback, and in hardcover), Forward Deployed AI Engineering (a working guide to the Forward Deployed AI Engineer role: what it is, where it came from, how it is practiced, and how to do it well; published by Packt in November 2026, 218 pages in print) and Founder Mode (how great founders stay close to product, people, judgment, and execution as companies scale). He writes a weekly newsletter, Nasser Ghanemzadeh’s Newsletter, which runs one real decision through one mental model for founders who invest and investors who build, and his work has been covered in Forbes, TechCrunch, Al Jazeera, and HuffPost. He is also the founder of Techly Media (https://techly.me/), his media and publishing brand.
 
 ## The books
 
-Forward Deployed AI Engineering: The Forward Deployed Engineer (FDE) Guide to Shipping Enterprise AI from Pilot to Production, by Nasser Ghanemzadeh. Independently published. First edition May 2026; current version 1.5, August 2026. 304 pages, 5 parts, 20 chapters, plus a workbook and annotated references. ISBN 979-8199517683.
+Forward Deployed AI Engineering: The Forward Deployed Engineer (FDE) Guide to Shipping Enterprise AI from Pilot to Production, by Nasser Ghanemzadeh. Published by Packt Publishing. First edition: paperback November 26, 2026; Kindle December 9, 2026. 218 pages in print, 5 parts, 20 chapters, plus a workbook and annotated references. Paperback ISBN 978-1809310163; Kindle ISBN 978-1809310156. This edition is the updated version of the book first self-published in May 2026, and it replaces that one.
 
-- Paperback: $19.99 at https://www.amazon.com/Forward-Deployed-AI-Engineering-Software/dp/B0H3VKKG38/
-- Kindle: $9.99 (also on Kindle Unlimited) at https://www.amazon.com/dp/B0H3KP9CVH/
+- Paperback: $54.99 at https://www.amazon.com/dp/1809310164/
+- Kindle: $43.99 at https://www.amazon.com/dp/B0HSLJBFN4/
 
 Daily Wisdom for Founders, Investors, and Managers: 366 Meditations on Mental Models, Misjudgment, and Money, by Nasser Ghanemzadeh. Independently published. First edition, October 6, 2026. 366 one-page meditations in twelve themed months: the latticework, the machinery of misjudgment, guarding the mind, the mathematics of wisdom, lessons from Darwin, systems and second-order effects, the psychology of money, the investor's temperament, the manager's craft, the founder's path, the not-to-do list, and the good life. Each day holds a quotation verified against a primary source, an essay of about 250 words, and one closing question or action. 399 pages in print, about 104,000 words. The book page lists all 366 day titles by date, each with its own link (for example https://ghanemzadeh.com/books/daily-wisdom/#june-8 for June 8, The Cobra Effect), and prints two days in full (January 1 and November 1). Paperback ISBN 979-8171712501.
 
@@ -71,7 +71,7 @@ Everything I do feeds the same operation. Here it is, in priority order.
 One is about judgment, one about the role, one about the operating practice underneath it. The first two chapters of Founder Mode and Forward Deployed AI Engineering are free, and so is a month of Daily Wisdom.
 
 [366 meditations · Out now #### Daily Wisdom One page a day on mental models, misjudgment, and money, for founders, investors, and managers.](https://ghanemzadeh.com/books/daily-wisdom/)
-[304 pages · Version 1.5 #### Forward Deployed AI Engineering The working guide to the FDE role: what the job is, how the work is done, how to break in.](https://ghanemzadeh.com/books/forward-deployed-ai-engineering/)
+[218 pages · Packt #### Forward Deployed AI Engineering The working guide to the FDE role: what the job is, how the work is done, how to break in.](https://ghanemzadeh.com/books/forward-deployed-ai-engineering/)
 [From HP to NVIDIA #### Founder Mode The history of calibrated founder involvement, and what the great companies paid for it.](https://ghanemzadeh.com/book/)
 
 04 · Selected work
@@ -886,13 +886,13 @@ URL: https://ghanemzadeh.com/best-forward-deployed-engineer-books/
 
 The Forward Deployed Engineer role now has a shelf of its own: seven books written about it, all published or revised in 2026, from a free 93-page PDF to a 746-page practitioner manual. A useful reading list pairs one of them with the best books on the skills the role is made of: AI engineering, data systems, product discovery, and the customer room. One of the seven is mine, so it is listed first and disclosed; the comparison below says when another one is the better pick.
 
-By [Nasser Ghanemzadeh](https://ghanemzadeh.com/). Last updated November 2026.
+By [Nasser Ghanemzadeh](https://ghanemzadeh.com/). Last updated December 2026.
 
 ### Books written about the FDE role
 
 #### 1. Forward Deployed AI Engineering, by Nasser Ghanemzadeh
 
-The working guide to the role itself: what an FDE is, where the model came from, how the work is practiced phase by phase, and how to break in. 304 pages across five parts and 20 chapters, with a workbook and annotated references at the back; first edition May 2026, updated August 2026, in paperback and on Kindle. It is strongest on the whole arc of an engagement and on the path into the job. Full disclosure: I wrote this one.
+The working guide to the role itself: what an FDE is, where the model came from, how the work is practiced phase by phase, and how to break in. 218 pages in print across five parts and 20 chapters, with a workbook and annotated references at the back. Packt published it in November 2026, in paperback and on Kindle, as the updated edition of the book I first self-published in May 2026. It is strongest on the whole arc of an engagement and on the path into the job. Full disclosure: I wrote this one.
 
 [Read about the book](https://ghanemzadeh.com/books/forward-deployed-ai-engineering/), including the full structure and sample chapters.
 
@@ -926,7 +926,7 @@ In Chinese, the writer Fan Bing (范冰), author of *Growth Hacker*, published *
 
 | Book | Format and status | Length | Best for |
 | --- | --- | --- | --- |
-| Forward Deployed AI Engineering (Ghanemzadeh) | Paperback and Kindle, updated August 2026 | 304 pages | The whole engagement arc and the path into the role |
+| Forward Deployed AI Engineering (Ghanemzadeh) | Paperback and Kindle, Packt, November 2026 | 218 pages | The whole engagement arc and the path into the role |
 | The Forward Deployed Engineer (Gayle) | O'Reilly early release; final edition listed for December 2027 | 350 pages (listed) | The enterprise view from a practising FDE |
 | FDE: Forward Deployed Engineer (Bommena) | Kindle, third edition | 746 pages | Agent engineering in depth, for people already in the job |
 | The Field Deployed Engineer's Handbook (Vaughan) | Leanpub, 90% complete | In progress | A platform-neutral handbook from discovery to handover |
@@ -934,7 +934,7 @@ In Chinese, the writer Fan Bing (范冰), author of *Growth Hacker*, published *
 | The Forward-Deployed Engineer (Cuofano) | Free PDF for an email, August 2026 | 93 pages | Buyers and leaders deciding whether to use FDEs |
 | Forward Deployed (Gramatikov) | Kindle, second edition, August 2026 | 281 pages | Leaders designing an FDE organization on the Palantir model |
 
-Details as listed by each publisher or store on October 12, 2026, and for Gramatikov on November 9, 2026.
+Details as listed by each publisher or store on October 12, 2026, for Gramatikov on November 9, 2026, and for my own book on December 2, 2026.
 
 ### Books on the skills the role is made of
 
@@ -1178,7 +1178,7 @@ Different topics, same operating lens. Daily Wisdom is a year of one-page medita
 
 [2026 · Out now ### Daily Wisdom 366 Meditations on Mental Models, Misjudgment, and Money 366 meditations. 399 pages in print. Kindle, paperback, and hardcover. One bad hire costs a year. One bad acquisition costs a decade. One bad partner can cost you the company. A year-long course in not fooling yourself, for founders, investors, and managers: a verified quotation, a short essay, and one question for every day of the year. Read a month free →](https://ghanemzadeh.com/books/daily-wisdom/)
 
-[2026 ### Forward Deployed AI Engineering The Forward Deployed Engineer (FDE) Guide to Shipping Enterprise AI from Pilot to Production 304 pages. First edition, May 2026. Version 1.5, August 2026. In May 2026, within a week of each other, Anthropic and OpenAI each launched a new company to put engineers inside their customers and ship working AI. This book is for the person who wants to do that work. Five parts: the landscape, the mindset and the method, the craft, becoming an FDE, and the economy and future. Read the first chapters →](https://ghanemzadeh.com/books/forward-deployed-ai-engineering/)
+[2026 ### Forward Deployed AI Engineering The Forward Deployed Engineer (FDE) Guide to Shipping Enterprise AI from Pilot to Production 218 pages in print. Published by Packt, November 2026. In May 2026, within a week of each other, Anthropic and OpenAI each launched a new company to put engineers inside their customers and ship working AI. This book is for the person who wants to do that work. Five parts: the landscape, the mindset and the method, the craft, becoming an FDE, and the economy and future. Read the first chapters →](https://ghanemzadeh.com/books/forward-deployed-ai-engineering/)
 
 [2026 ### Founder Mode How the Great Companies Are Actually Built 254 pages. First edition. In 2024, Paul Graham named "Founder Mode" after Brian Chesky's talk at a YC alumni dinner. The practice is older than the name. HP, Disney, Apple, Pixar, Amazon, NVIDIA, and Costco built their best work this way. This book traces how, and is honest about the costs. Read the first two chapters →](https://ghanemzadeh.com/book/)
 
@@ -2230,14 +2230,14 @@ The Forward Deployed Engineer book: a working guide to the role OpenAI and Anthr
 
 *The Forward Deployed Engineer (FDE) Guide to Shipping Enterprise AI from Pilot to Production*
 
-First edition, May 2026 · Version 1.5, August 2026 · 304 pages · ISBN 979-8199517683
+Published by Packt · First edition, November 2026 · 218 pages in print · Paperback ISBN 978-1809310163 · Kindle ISBN 978-1809310156
 
-What's new in Version 1.5: coverage updated through August 2026, including the AWS $1 billion FDE program and Microsoft's $2.5 billion Frontier initiative.
+This is the updated edition of the book first self-published in May 2026, and it replaces that one. Paperback out now. Kindle out December 9, 2026.
 
 For eighteen months before May 2026, the Forward Deployed Engineer was already the most-discussed engineering role in the industry. Then, within a week of each other, the two most valuable private AI companies announced new entities to put engineers inside their customers and ship working AI systems. Anthropic formed a new AI services company with Blackstone, Hellman & Friedman, and Goldman Sachs. OpenAI launched the OpenAI Deployment Company with more than $4 billion of investment, built around Forward Deployed Engineers. Same playbook. This book is for the person who wants to do that work.
 
-[Order on Kindle](https://www.amazon.com/dp/B0H3KP9CVH/)
-[Order Paperback](https://www.amazon.com/Forward-Deployed-AI-Engineering-Software/dp/B0H3VKKG38/)
+[Order Paperback](https://www.amazon.com/dp/1809310164/)
+[Get the Kindle edition](https://www.amazon.com/dp/B0HSLJBFN4/)
 
 Or read the sample chapters (PDF) now. Sign up and they land in your inbox.
 
@@ -2347,7 +2347,7 @@ More on the [home page](https://ghanemzadeh.com/). Also by Nasser: [Founder Mode
 
 ### Read the first chapters
 
-Join the launch list and the first chapters land in your inbox now. The full Kindle and paperback editions are available on Amazon today.
+Join the launch list and the first chapters land in your inbox now. The paperback is on Amazon today, and the Kindle edition follows on December 9, 2026.
 
 You'll also get the newsletter. One email a week, easy unsubscribe.
 
@@ -2367,7 +2367,7 @@ Three readers in particular. Early-career engineers (3 to 5 years in) who recogn
 
 #### How long is it and how is it organized?
 
-304 pages, organized into five parts and 20 chapters: the landscape, the mindset and method, the craft, becoming an FDE, and the economy and future. Plus a workbook and annotated references at the back.
+218 pages in print, organized into five parts and 20 chapters: the landscape, the mindset and method, the craft, becoming an FDE, and the economy and future. Plus a workbook and annotated references at the back.
 
 #### Why this book instead of the other AI books?
 
@@ -2375,15 +2375,15 @@ Most AI books are about the models. This one is about the practice of deploying 
 
 #### When is it available?
 
-First edition, May 2026. The current version is 1.5, August 2026. The full Kindle and paperback editions are available now on Amazon, and you can subscribe to the launch list above to read the first chapters.
+Packt published the paperback on November 26, 2026, and it is on Amazon now. The Kindle edition is out on December 9, 2026 and can be ordered today. This edition is the updated version of the book first self-published in May 2026, and it replaces that one. You can subscribe to the launch list above to read the first chapters.
 
 #### What formats?
 
-Kindle and paperback are both available now on Amazon. You can also read the first chapters by subscribing to the launch list.
+Paperback and Kindle, both published by Packt and sold on Amazon. The paperback is available now and the Kindle edition is out on December 9, 2026. You can also read the first chapters by subscribing to the launch list.
 
 #### Is this affiliated with Palantir, OpenAI, or Anthropic?
 
-No. Independent publication. The book discusses these organizations because they shape the role, but the author is not affiliated with any of them. Views are the author's alone.
+No. The book is published by Packt and discusses these organizations because they shape the role, but neither the author nor the book is affiliated with any of them. Views are the author's alone.
 
 ### Keep exploring the role
 
@@ -2399,7 +2399,7 @@ No. Independent publication. The book discusses these organizations because they
 
 - [The best Forward Deployed Engineer books and resources](https://ghanemzadeh.com/best-forward-deployed-engineer-books/). What to read around this book, including the free essays and talks.
 
-Independent publication. Not affiliated with Anthropic, OpenAI, Google, Palantir, Y Combinator, Andreessen Horowitz, or any other organization mentioned in this book. Product and company names are trademarks of their respective owners. Views are the author's alone.
+Published by Packt Publishing. Not affiliated with Anthropic, OpenAI, Google, Palantir, Y Combinator, Andreessen Horowitz, or any other organization mentioned in this book. Product and company names are trademarks of their respective owners. Views are the author's alone.
 
 ---
 
@@ -3582,7 +3582,7 @@ Free. The chapters arrive in your first email. Unsubscribe in one click.
 
 Two books, four opening chapters, one email. This is what lands in your inbox the moment you subscribe:
 
-[Chapters 1 and 2 #### Forward Deployed AI Engineering The first two chapters of the 304-page working guide to the role OpenAI and Anthropic put on the map.](https://ghanemzadeh.com/books/forward-deployed-ai-engineering/)
+[Chapters 1 and 2 #### Forward Deployed AI Engineering The first two chapters of the 218-page working guide to the role OpenAI and Anthropic put on the map.](https://ghanemzadeh.com/books/forward-deployed-ai-engineering/)
 [Chapters 1 and 2 #### Founder Mode The first two chapters on how the great companies are actually built.](https://ghanemzadeh.com/book/)
 
 There's no checkout and no download page to dig through. The chapters are just there, in the first email.
