@@ -55,6 +55,17 @@ function htmlEscape(s) {
     .replace(/"/g, '&quot;');
 }
 
+// Substack HTML-encodes text inside the feed's CDATA (a curly apostrophe
+// arrives as &#8217;), so decode it before htmlEscape() encodes it once.
+const NAMED_ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+function decodeEntities(s) {
+  return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => {
+    if (e[0] !== '#') return NAMED_ENTITIES[e.toLowerCase()] ?? m;
+    const hex = e[1] === 'x' || e[1] === 'X';
+    return String.fromCodePoint(hex ? parseInt(e.slice(2), 16) : Number(e.slice(1)));
+  });
+}
+
 function getCDATA(block, tag) {
   const cdata = block.match(new RegExp(`<${tag}><!\\[CDATA\\[([\\s\\S]*?)\\]\\]><\\/${tag}>`));
   if (cdata) return cdata[1].trim();
@@ -116,8 +127,8 @@ async function fetchFromRss(url = FEED_URL) {
   if (blocks.length === 0) throw new Error('No <item> blocks parsed from feed');
 
   return blocks.slice(0, MAX_ITEMS).map((block) => {
-    const title = getCDATA(block, 'title');
-    const dek = getCDATA(block, 'description');
+    const title = decodeEntities(getCDATA(block, 'title'));
+    const dek = decodeEntities(getCDATA(block, 'description'));
     const link = getCDATA(block, 'link');
     const pubDate = getCDATA(block, 'pubDate');
     if (!title || !link || !pubDate) {
